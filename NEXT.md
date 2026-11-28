@@ -10,14 +10,14 @@ Each section ends with a concrete "before it": what to read or do before the nex
 
 ## web
 
-- **Next step:** the 28 Nov re-tests. DNS terms and the styled-heading gap are due 28 Nov (held back), and 28 Nov also has the four steps, the head, TCP before TLS, 304, URL vs hostname and the five DNS items (3 days). Warm-up is 3 or 4 questions, oldest first, and the rest carry over. The first systems session (chapter 1 of Volume 1) is also planned for this weekend, 28 to 29 Nov.
-- **Why:** 28 Nov is a heavy day, so take the oldest first and let the rest carry to the next day. 503, the doctype and element vs tag passed and are spaced out.
+- **Next step:** the 29 Nov re-tests are light: heading levels, redirects, correct nesting, and the `body` and void elements (all 3 days). 30 Nov has the doctype's original purpose. Warm-up is 3 or 4 questions, oldest first. Then the HTML diagnostic, or the next HTML page. The first systems session (chapter 1 of Volume 1) is also planned for this weekend, 28 to 29 Nov.
+- **Why:** the backlog was cleared on 28 Nov: eleven items moved to 7 days (due 5 Dec). The next busy day is 5 Dec.
 - **Before it (optional):** about 10 minutes on the next HTML page, Structuring documents (the doctype, `lang`, the head and landmarks), then the headings section of Headings and paragraphs. Basic HTML syntax is read and tested.
-- **Revisit:** `www.example.com` is the hostname and `www` is a subdomain, and `example.com` and `www.example.com` are different names with their own records; a styled `div` is not a heading element, so screen readers leave it out of the headings list.
+- **Revisit:** HTTP and the port were not named when walking through a request (the request is an HTTP request over the TLS channel to port 443), "hostname" means the whole host in a URL (and a machine's short name in system administration), a styled `div` is not a heading element, and the doctype's original purpose (checking HTML against the rules it names).
 - **To teach later (not yet covered):** the port, the query, the fragment and the request line, with the URLs and HTTP messages topics.
 - **Questions to come back to:** each subject has a `QUESTIONS.md` (`web/`, `networking/`, `systems/`) listing questions that came up while studying or at work, with where and when each is covered. Check the workspace's file at the start of a session and answer any whose topic is coming up.
 - **Topic lists:** all subjects are drafted in `web/TOPICS.md` and `networking/TOPICS.md`; review and edit them when you have time. Every row in `reviews.md` and `gaps.md` has a Topic column that the Mastery Map reads.
-- **Last session:** 2026-11-27: four warm-up questions (500 vs 503, URL vs hostname vs domain name, the doctype, the styled heading), then element vs tag and void elements.
+- **Last session:** 2026-11-28: cleared the backlog in five questions (DNS terms, the styled heading, a walk-through of a request, DNS answers and TTLs, 304 and the head).
 
 ## japanese
 
