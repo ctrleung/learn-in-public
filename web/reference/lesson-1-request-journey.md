@@ -44,6 +44,19 @@ A `503` means the server is temporarily unable to handle the request, usually be
 - **DNS is not involved.** A redirect is an instruction from the server at the HTTP level. DNS maps only a hostname to an IP address and knows nothing about paths, so changing a DNS record would not change the address bar.
 - **`304 Not Modified` is a 3xx but not a redirect.** It answers a conditional request (the client sent `If-None-Match` or `If-Modified-Since`) and means "your cached copy is still good": no body and no new location.
 
+### Redirects and the HTTP method
+A redirect makes the browser send a new request to the `Location` URL. The question is which method that new request uses.
+- A `GET` stays a `GET` with every redirect code. No redirect turns a `GET` into a `POST`.
+- For a request that started as a `POST`: `301` and `302` let a client change it to a `GET` (browsers usually do, and the body is dropped), so it is not guaranteed either way. `303` always makes the follow-up a `GET`. `307` and `308` must keep the same method and body, which is why they exist.
+
+**Post/Redirect/Get (a server-rendered form):**
+1. The page with the form is a `GET /signup`.
+2. Submitting the form sends a `POST` to the form's `action` URL, with the data in the body.
+3. Without a redirect, the server answers with the result page directly. The address bar shows the URL the form was posted to, and the browser remembers that the page came from a `POST`, so a refresh repeats the `POST` (and the browser asks to confirm resubmitting the form), which can create a duplicate.
+4. With a redirect, the server answers the `POST` with a redirect (often `303`) to a result page. The browser makes a `GET` to it, so a refresh repeats the harmless `GET`. This is why the pattern exists.
+
+**Server-rendered pages vs single-page apps:** in a server-rendered site the browser *navigates*, so the response is the next page and the address bar shows its URL. In a single-page app, JavaScript sends a `fetch`, the response is data for the code, and the address bar does not change unless the app changes it. A response has no method; only the request does.
+
 > **Mix-ups to watch:** 301 is not "unauthorized" and 503 is not "internal server error". Those are different codes (401 and 500), which the MDN page names but doesn't define. Look them up in MDN's HTTP status reference.
 
 ## Packets
