@@ -35,6 +35,13 @@ Each section ends with a concrete "before it": what to read or do before the nex
 - **Revisit:** nothing in the queue yet.
 - **Last session:** none yet.
 
+## python
+
+- **Next step:** the diagnostic: a few typed questions and small coding tasks to see what you remember, then block 1 of `python/PLAN.md`.
+- **Why:** workspace created 3 Dec; nothing tested yet.
+- **Before it:** nothing.
+- **Last session:** 2026-12-03, setup.
+
 ## how-to-learn
 
 - **Next step:** up to one due review item per warm-up. Two mastery items passed on 23 Nov and are due 26 Nov; the other three are still due.
